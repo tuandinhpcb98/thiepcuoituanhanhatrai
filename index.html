@@ -100,22 +100,28 @@ a{color:inherit}
     radial-gradient(ellipse 120% 80% at 50% 30%, transparent 40%, rgba(18,4,3,.4) 100%);
 }
 .hero > div{width:100%;max-width:40rem;position:relative;z-index:1}
-.hero small{color:#f4dcb3;font-size:1.02rem;letter-spacing:.08em;font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.hero small{color:#7a3632;font-size:1.05rem;letter-spacing:.08em;font-weight:600}
 .hero h1{
   font-family:"Pinyon Script",cursive;
   font-weight:400;
-  font-size:clamp(2.4rem,9vw,5.5rem);
+  font-size:clamp(2.6rem,9.5vw,5.5rem);
   line-height:1.15;
   margin:.8rem 0;
   display:flex;
   flex-direction:column;
   align-items:center;
-  color:#fff;
-  text-shadow:0 2px 10px rgba(0,0,0,.7), 0 4px 30px rgba(0,0,0,.5);
+  color:#8a2f2f;
+  text-shadow:0 2px 12px rgba(255,255,255,.65);
 }
 .hero h1 span{white-space:nowrap}
-.hero h1 em{font:500 .45em/1.2 "Cormorant Garamond",serif;font-style:normal;color:#eac898;margin:.1em 0;text-shadow:0 2px 10px rgba(0,0,0,.75)}
-.hero p{margin:0;font-size:1.1rem;letter-spacing:.06em;font-weight:500;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.hero h1 em{font:600 .45em/1.2 "Cormorant Garamond",serif;font-style:normal;color:#9c6438;margin:.1em 0}
+.hero p{margin:0;font-size:1.1rem;letter-spacing:.06em;font-weight:600;color:#6f2a27}
+
+/* Giữ chữ trắng sáng nếu sau này bạn thêm ảnh nền heroPhoto */
+.hero.photo small{color:#f4dcb3;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.hero.photo h1{color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7), 0 4px 30px rgba(0,0,0,.5)}
+.hero.photo h1 em{color:#eac898;text-shadow:0 2px 10px rgba(0,0,0,.75)}
+.hero.photo p{color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.8)}
 
 /* Thanh thao tác dưới đáy */
 #bar{position:fixed;left:50%;translate:-50% 0;width:min(34rem,calc(100% - 1.6rem));bottom:calc(.8rem + env(safe-area-inset-bottom,0px));z-index:20;display:none;gap:.6rem;align-items:center;transition:transform .35s ease,opacity .35s ease}
@@ -143,10 +149,10 @@ body.hasbar footer{padding-bottom:6.5rem}
 .inv-names .nm1{align-self:flex-start}
 .inv-names .amp{align-self:center;font:500 2rem/1 "Cormorant Garamond",serif}
 .inv-names .nm2{align-self:flex-end}
-.inv-fam{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:34rem;margin:0 auto 2.2rem}
-.inv-fam h3{font:500 1.7rem/1.2 "Cormorant Garamond",serif;color:#111;margin:0 0 .6rem}
-.inv-fam p{margin:.1rem 0;font-size:.95rem;color:#12263a}
-.inv-fam .city{margin-top:1rem}
+.inv-fam{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;max-width:34rem;margin:0 auto 2.2rem;text-align:center}
+.inv-fam h3{font:700 1.75rem/1.2 "Cormorant Garamond",serif;color:var(--wine);margin:0 0 .6rem}
+.inv-fam p{margin:.2rem 0;font-family:"Be Vietnam Pro",sans-serif;font-size:.96rem;font-weight:600;color:#2b1c1b;line-height:1.6}
+.inv-fam .city{margin-top:.85rem;font-weight:600;color:#5f1f1d}
 .inv-k,.inv-t,.inv-k2{font-family:"Playfair Display",serif;font-weight:600;text-transform:uppercase;color:#222;margin:0}
 .inv-k,.inv-k2{font-size:1.02rem}
 .inv-t{font-size:clamp(1.25rem,5.5vw,1.6rem);margin-bottom:.9rem}
