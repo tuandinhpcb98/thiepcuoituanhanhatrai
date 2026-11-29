@@ -317,7 +317,7 @@ footer{background:var(--wine2);color:#f0d9de;text-align:center;padding:3rem 1.25
   </div>
   <p class="inv-k">Trân trọng kính mời</p>
   <p class="guest" id="guest">Quý Khách</p>
-  <p class="inv-t">Tiệc mừng lễ thành hôn</p>
+  <p class="inv-t">Đến dự Tiệc Mừng Lễ Thành Hôn của hai con chúng tôi
   <p class="inv-k2" id="atTime"></p>
   <div class="dateRow"><span class="m" id="dM"></span><span class="big" id="dD"></span><span class="y" id="dY"></span></div>
   <p class="lunarTxt"></p>
@@ -379,7 +379,11 @@ footer{background:var(--wine2);color:#f0d9de;text-align:center;padding:3rem 1.25
     <h2>Bản đồ</h2>
     <p class="sub" id="addr">PHỐ ĐÔI PALACE</p>
     <p class="sub">Địa chỉ: 99 ĐT743, KP. Tân Long, P. Tân Đông Hiệp, Dĩ An, BD</p>
-    <iframe class="map" id="map" title="Bản đồ địa điểm tiệc cưới" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe class="map" id="map" title="Bản đồ địa điểm tiệc cưới" loading="lazy" referrerpolicy="no-referrer-when-downgrade " width="100%" 
+    height="250" 
+    style="border:0; border-radius: 12px;" 
+    allowfullscreen="" 
+    loading="lazy"></iframe>
     <p style="text-align:center;margin-top:1rem"><a class="btn dark" id="mapLink" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a></p>
   </div>
 </section>
@@ -895,10 +899,12 @@ $("rsvp").addEventListener("submit", function(e){
 /* ========================================================= */
 const canvas = document.getElementById('fireworksCanvas');
 const ctx = canvas.getContext('2d');
-let particles = [];
-let rockets = [];
-let fwRunning = false;
-let fwReqId;
+canvas.style.display = 'block';
+  resizeCanvas();
+  fwRunning = true;
+  rockets = [];
+  particles = [];
+loop();
 
 function resizeCanvas() {
   canvas.width = window.innerWidth;
